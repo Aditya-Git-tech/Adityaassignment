@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" output="target/classes" path="src/main/java">
+		<attributes>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry excluding="**" kind="src" output="target/classes" path="src/main/resources">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="optional" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" output="target/test-classes" path="src/test/java">
+		<attributes>
+			<attribute name="test" value="true"/>
+			<attribute name="optional" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry excluding="**" kind="src" output="target/test-classes" path="src/test/resources">
+		<attributes>
+			<attribute name="test" value="true"/>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="optional" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.m2e.MAVEN2_CLASSPATH_CONTAINER">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="Jars/batik-anim-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-awt-util-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-bridge-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-codec-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-constants-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-css-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-dom-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-ext-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-gvt-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-i18n-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-parser-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-script-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-shared-resources-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-svg-dom-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-svggen-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-svgrasterizer-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-transcoder-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-util-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/batik-xml-1.14.jar"/>
+	<classpathentry kind="lib" path="Jars/bcpkix-jdk15on-1.70.jar"/>
+	<classpathentry kind="lib" path="Jars/bcprov-jdk15on-1.70.jar"/>
+	<classpathentry kind="lib" path="Jars/bcutil-jdk15on-1.70.jar"/>
+	<classpathentry kind="lib" path="Jars/commons-codec-1.15.jar"/>
+	<classpathentry kind="lib" path="Jars/commons-collections4-4.4.jar"/>
+	<classpathentry kind="lib" path="Jars/commons-compress-1.21.jar"/>
+	<classpathentry kind="lib" path="Jars/commons-io-2.11.0.jar"/>
+	<classpathentry kind="lib" path="Jars/commons-logging-1.2.jar"/>
+	<classpathentry kind="lib" path="Jars/commons-math3-3.6.1.jar"/>
+	<classpathentry kind="lib" path="Jars/curvesapi-1.07.jar"/>
+	<classpathentry kind="lib" path="Jars/fontbox-2.0.26.jar"/>
+	<classpathentry kind="lib" path="Jars/graphics2d-0.40.jar"/>
+	<classpathentry kind="lib" path="Jars/jakarta.activation-2.0.1.jar"/>
+	<classpathentry kind="lib" path="Jars/jakarta.xml.bind-api-3.0.1.jar"/>
+	<classpathentry kind="lib" path="Jars/log4j-api-2.18.0.jar"/>
+	<classpathentry kind="lib" path="Jars/pdfbox-2.0.26.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-examples-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-excelant-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-javadoc-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-ooxml-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-ooxml-full-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-ooxml-lite-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/poi-scratchpad-5.2.3.jar"/>
+	<classpathentry kind="lib" path="Jars/selenium-server-4.18.0.jar"/>
+	<classpathentry kind="lib" path="Jars/slf4j-api-1.7.36.jar"/>
+	<classpathentry kind="lib" path="Jars/SparseBitSet-1.2.jar"/>
+	<classpathentry kind="lib" path="Jars/xml-apis-1.4.01.jar"/>
+	<classpathentry kind="lib" path="Jars/xml-apis-ext-1.3.04.jar"/>
+	<classpathentry kind="lib" path="Jars/xmlbeans-5.1.1.jar"/>
+	<classpathentry kind="lib" path="Jars/xmlgraphics-commons-2.6.jar"/>
+	<classpathentry kind="lib" path="Jars/xmlsec-3.0.0.jar"/>
+	<classpathentry kind="output" path="target/classes"/>
+</classpath>
